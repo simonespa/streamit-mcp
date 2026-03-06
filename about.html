@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamIt - About</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-gray-100 text-gray-900 p-8 font-sans">
+    <div class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow-sm">
+        <h1 class="text-3xl font-bold mb-6">About This Project</h1>
+        <p class="mb-4">
+            This application demonstrates how to build a persistent media player experience without using a Single Page
+            Application (SPA) architecture.
+        </p>
+        <p class="mb-4">
+            By utilizing an App Shell architecture with an iframe, we ensure the <code>audio-player</code> component
+            remains in the DOM while the content area navigates independently.
+        </p>
+        <p class="mb-4">
+            Cross-tab synchronization is achieved via the <code>BroadcastChannel</code> API, ensuring state consistency
+            across multiple instances of the application.
+        </p>
+    </div>
+</body>
+
+</html>

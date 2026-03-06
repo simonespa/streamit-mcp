@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Reset or global styles can go here */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* Main shell should not scroll, iframe will handle content */
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

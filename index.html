@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamIt - Live Radio</title>
+  </head>
+  <body class="bg-gray-900 text-white overflow-hidden flex flex-col h-screen">
+    <div id="app" class="flex flex-col h-full">
+      <nav-bar></nav-bar>
+      <div class="flex-1 relative">
+        <iframe 
+          name="content-frame" 
+          src="home.html" 
+          class="w-full h-full border-none bg-gray-100"
+          title="Content Frame"
+        ></iframe>
+      </div>
+      <audio-player></audio-player>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
